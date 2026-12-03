@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ais-charity-connections.netlify.app/sitemap.xml
+Sitemap: https://aischarityconnections.org/sitemap.xml
